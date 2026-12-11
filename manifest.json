@@ -1,0 +1,16 @@
+{
+  "total_products": 300,
+  "categories": {
+    "Electronics and Computers": 45,
+    "Phones and Accessories": 35,
+    "Books and Stationery": 40,
+    "Clothing and Footwear": 40,
+    "Furniture and Hostel Items": 40,
+    "Kitchen and Household": 35,
+    "Sports and Fitness": 25,
+    "Beauty and Personal Care": 20,
+    "Student Essentials": 20
+  },
+  "image_files": 300,
+  "image_type": "SVG sample illustrations; not photographs"
+}
